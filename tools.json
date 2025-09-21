@@ -1,0 +1,768 @@
+{
+    "tools": [
+      {
+        "name": "get_market_status_base",
+        "description": "Get real-time market status and overview data for NSE India. Returns market open/close status for all segments (Capital Market, Currency, Commodity, Debt, Currency Future), current NIFTY 50 index value with change and percentage, total market capitalization in multiple currencies, and GIFT NIFTY futures data. Use this tool when users ask about: market hours, trading status, current market conditions, NIFTY 50 levels, market cap, whether markets are open or closed, overall market overview, or general market state information. Example queries: 'Is the market open today?', 'What is the current NIFTY 50 value?', 'Show me market status for all segments', 'What is the market capitalization today?', 'Is NSE trading right now?', 'Get current market conditions', 'What are the market hours status?', 'Show me NIFTY 50 change and percentage', 'Is the capital market open?', 'What is the current market state?'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/",
+        "method": "GET",
+        "tags": ["Base"]
+      },
+      {
+        "name": "get_swagger_specification",
+        "description": "Get the complete OpenAPI specification and API documentation for NSE India. Returns comprehensive API information including all available endpoints, parameters, response schemas, server configuration, API tags (Base, Common, Equity, Index, Commodity, Helpers), and detailed endpoint descriptions. Use this tool when users ask about: API documentation, available endpoints, API structure, how to use the API, what APIs are available, API reference, endpoint details, or need to understand the complete API capabilities. Example queries: 'Show me the API documentation', 'What endpoints are available?', 'How do I use this API?', 'Get the API reference', 'What can this API do?', 'Show me all available APIs', 'What are the API endpoints?', 'How to access the API?', 'Get API specification', 'What parameters does the API accept?'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/v1/swagger.json",
+        "method": "GET",
+        "tags": ["Base"]
+      },
+      {
+        "name": "get_glossary",
+        "description": "Get comprehensive financial glossary and dictionary from NSE India containing detailed definitions of trading terms, market concepts, investment terminology, and financial instruments. Returns extensive collection of financial terms covering trading operations (ADR, Arbitrage, Bear/Bull markets), options and futures (Call/Put options, Strike price, Expiration), market operations (Clearing, Settlement, Margin, Delivery), investment concepts (Portfolio, Beta, Volatility, Yield), corporate actions (Bonus shares, Book building), and risk management (Stop-loss, Hedge, Leverage). Use this tool when users ask about: financial term definitions, trading terminology, market concepts, investment vocabulary, what a financial term means, understanding trading jargon, or need explanations of financial instruments. Example queries: 'What does arbitrage mean?', 'Define call option', 'What is a bear market?', 'Explain margin trading', 'What does beta mean in stocks?', 'Define futures contract', 'What is portfolio management?', 'Explain stop-loss order', 'What does volatility mean?', 'Define hedge fund'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/glossary",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_market_status",
+        "description": "Get comprehensive market status and trading information for NSE India. Returns detailed market state data including open/close status for all market segments (Capital Market, Currency, Commodity, Debt, Currency Future), current NIFTY 50 index value with change and percentage, total market capitalization in multiple currencies, and GIFT NIFTY futures trading data. Provides real-time market conditions, trading session status, and current market overview. Use this tool when users ask about: market trading status, current market conditions, NIFTY 50 levels, market capitalization, whether markets are open or closed, trading session information, market overview, or general market state. Example queries: 'Is the market open today?', 'What is the current NIFTY 50 value?', 'Show me market status for all segments', 'What is the market capitalization today?', 'Is NSE trading right now?', 'Get current market conditions', 'What are the market hours status?', 'Show me NIFTY 50 change and percentage', 'Is the capital market open?', 'What is the current market state?'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/marketStatus",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_market_turnover",
+        "description": "Get the current market turnover data for NSE India",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/marketTurnover",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_equity_master",
+        "description": "Get comprehensive equity master list and index categorization from NSE India. Returns complete classification of all NSE indices and securities organized into categories: Indices Eligible In Derivatives (NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES), Broad Market Indices (NIFTY MIDCAP, NIFTY SMALLCAP, NIFTY 100, NIFTY 200), Sectoral Indices (NIFTY AUTO, NIFTY FMCG, NIFTY IT, NIFTY PHARMA), Thematic Indices (NIFTY COMMODITIES, NIFTY INFRASTRUCTURE, NIFTY ESG), Strategy Indices (NIFTY DIVIDEND OPPORTUNITIES, NIFTY VALUE, NIFTY QUALITY), and trading permissions. Use this tool when users ask about: available NSE indices, index categories, sectoral indices, thematic indices, strategy indices, derivatives eligible indices, broad market indices, or need to understand NSE index classification. Example queries: 'What NSE indices are available?', 'Show me all sectoral indices', 'What are the thematic indices?', 'List derivatives eligible indices', 'What broad market indices exist?', 'Show me strategy indices', 'What are the NIFTY indices?', 'List all NSE index categories', 'What indices are available for trading?', 'Show me index classification'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/equityMaster",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_holidays",
+        "description": "Get comprehensive holiday calendar for NSE India across all market segments. Returns detailed holiday information organized by market segments including Capital Market (CM), Currency & Bond Market (CBM), Currency Derivatives (CD), Commodity Market (COM), Futures & Options (FO), Interest Rate Derivatives (IRD), Mutual Fund (MF), and other specialized markets. Each holiday entry includes trading date, weekday, description, and session details (morning/evening). Use this tool when users ask about: NSE holidays, trading holidays, market closure dates, holiday calendar, when markets are closed, trading schedule, market holidays by segment, or need to check specific holiday dates. Example queries: 'What are the NSE holidays?', 'Show me trading holidays', 'When is the market closed?', 'List all market holidays', 'What holidays are coming up?', 'Show me holiday calendar', 'When is Diwali holiday?', 'What are the clearing holidays?', 'List market closure dates', 'Show me trading schedule'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["trading", "clearing"],
+              "description": "Holiday list for trading or clearing"
+            }
+          },
+          "required": ["type"]
+        },
+        "endpoint": "/api/holidays",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_circulars",
+        "description": "Get comprehensive NSE India circulars and regulatory announcements. Returns detailed circular information including circular numbers, dates, subjects, file links, departments (Compliance, Trading, Listing, Surveillance, Clearing), categories (Compliance, Trading, Listing, Others), file types (PDF/ZIP), and download links. Circulars cover regulatory updates, trading rules, listing announcements, surveillance measures, mutual fund updates, settlement procedures, and corporate actions. Use this tool when users ask about: NSE circulars, regulatory announcements, latest circulars, compliance updates, trading rules, listing announcements, surveillance measures, or need to access official NSE communications. Example queries: 'Show me NSE circulars', 'Get latest circulars', 'What are the recent regulatory updates?', 'Show me compliance circulars', 'List trading circulars', 'What are the latest announcements?', 'Show me listing circulars', 'Get surveillance circulars', 'What are the recent NSE updates?', 'Show me regulatory circulars'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "isLatest": {
+              "type": "boolean",
+              "description": "Boolean value to get latest circulars",
+              "default": false
+            }
+          },
+          "required": []
+        },
+        "endpoint": "/api/circulars",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_merged_daily_reports",
+        "description": "Get merged daily reports for different market segments",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "enum": ["capital", "derivatives", "debt"],
+              "description": "Key for merged daily reports"
+            }
+          },
+          "required": ["key"]
+        },
+        "endpoint": "/api/mergedDailyReports",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_all_indices",
+        "description": "Get comprehensive data for all NSE indices across all categories. Returns detailed information for Indices Eligible In Derivatives (NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES), Broad Market Indices (NIFTY 100, NIFTY 200, NIFTY 500, NIFTY MIDCAP, NIFTY SMALLCAP, INDIA VIX), Sectoral Indices (NIFTY AUTO, NIFTY FMCG, NIFTY IT, NIFTY PHARMA, NIFTY METAL), Strategy Indices (NIFTY DIVIDEND OPPORTUNITIES, NIFTY VALUE, NIFTY QUALITY, NIFTY ALPHA), Thematic Indices (NIFTY COMMODITIES, NIFTY INFRASTRUCTURE, NIFTY ESG, NIFTY DEFENCE), and Fixed Income Indices (Government Securities, Bharat Bond). Each index includes current value, change, percentage change, PE/PB ratios, advances/declines count, year high/low, and historical performance data. Use this tool when users ask about: all NSE indices, index performance comparison, sector-wise index data, broad market overview, index categories, current index values, index changes, market breadth, or comprehensive index analysis. Sample queries: 'Show me all NSE indices', 'What are the current values of all indices?', 'Get performance of all sectoral indices', 'Show me broad market indices data', 'What are the advances and declines across all indices?', 'Get all NIFTY indices with their changes', 'Show me index performance across all categories', 'What are the current PE ratios of all indices?', 'Get comprehensive index overview', 'Show me all thematic and strategy indices'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/allIndices",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_index_names",
+        "description": "Get comprehensive mapping of all NSE index names and symbols. Returns two-way mapping between index symbols and their full names covering all NSE indices including major indices (NIFTY 50, NIFTY 100, NIFTY 500), sectoral indices (NIFTY AUTO, NIFTY IT, NIFTY PHARMA, NIFTY METAL), strategy indices (NIFTY VALUE, NIFTY QUALITY, NIFTY ALPHA), thematic indices (NIFTY COMMODITIES, NIFTY INFRASTRUCTURE, NIFTY ESG, NIFTY DEFENCE), fixed income indices (Government Securities, Bharat Bond), and specialized indices (INDIA VIX, derivatives). Provides symbol-to-name mapping (stn) and name-to-symbol mapping (nts) for easy lookup and reference. Use this tool when users ask about: index names list, index symbols, mapping between index names and symbols, available NSE indices, index name lookup, symbol lookup, list of all index names, index reference data, or when needing to convert between index names and symbols. Sample queries: 'What are all the NSE index names?', 'Show me index symbols and their full names', 'Get mapping of index names to symbols', 'What is the symbol for NIFTY 50?', 'List all available NSE indices', 'Show me index name lookup table', 'Get all index symbols', 'What are the full names of all indices?', 'Show me index reference data', 'Get index name to symbol mapping'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/indexNames",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_all_symbols",
+        "description": "Get comprehensive list of all NSE equity symbols available for trading. Returns complete list of stock symbols covering all market segments including large cap stocks (RELIANCE, TCS, HDFCBANK, INFY, HINDUNILVR, ITC), mid cap stocks (ADANIPORTS, BAJAJFINSV, BAJFINANCE, TITAN), small cap stocks, and various sectors like Banking, IT, Pharma, FMCG, Auto, Energy, Infrastructure, and other financial instruments. Provides simple array format with all available equity symbols for easy reference and lookup. Use this tool when users ask about: all NSE stock symbols, complete list of tradeable stocks, available equity symbols, stock symbol lookup, list of all companies on NSE, equity symbols reference, all listed stocks, NSE symbol database, or when needing to get comprehensive list of all available stocks for trading. Sample queries: 'What are all the NSE stock symbols?', 'Show me complete list of tradeable stocks', 'Get all available equity symbols', 'List all companies listed on NSE', 'What stocks are available for trading?', 'Show me all NSE symbols', 'Get comprehensive stock symbol list', 'What are all the listed stocks?', 'Show me all equity symbols', 'Get complete NSE symbol database'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/api/allSymbols",
+        "method": "GET",
+        "tags": ["Common"]
+      },
+      {
+        "name": "get_equity_details",
+        "description": "Get comprehensive detailed information about a specific NSE equity symbol. Returns extensive stock data including company information (symbol, company name, industry, ISIN, listing date), trading details (active series, F&O status, SLB status, derivatives availability), real-time market data (current price, change, percentage change, open, close, VWAP, intraday high/low), price bands (upper/lower circuit limits), volume data (total traded volume, buy/sell quantities), industry classification (macro, sector, industry, basic industry), index membership (all NSE indices the stock belongs to), security information (board status, trading status, face value, issued size), pre-open market data (pre-open orders and quantities), and historical data (week high/low with dates). Use this tool when users ask about: specific stock details, stock information, company details, stock price data, stock trading information, stock market data, equity analysis, stock fundamentals, stock trading status, or detailed stock information for a particular symbol. Sample queries: 'Get details for RELIANCE stock', 'Show me information about TCS', 'What are the details of HDFCBANK?', 'Get stock information for INFY', 'Show me details about ITC stock', 'What is the current data for BAJFINANCE?', 'Get comprehensive info for TITAN', 'Show me stock details for ADANIPORTS', 'What are the details of HINDUNILVR?', 'Get stock information for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_series",
+        "description": "Get available trading series information for a specific NSE equity symbol. Returns list of all available trading series codes for the given stock symbol including EQ (Equity series), BE (Book Entry series), T0 (Trade-to-Trade series), N1-N7 (Normal series), AE/AF (Additional equity series), BL (Block deal series), RL (Rights issue series), NB/NC (New series), and other specialized series. Each series represents different trading segments, conditions, or restrictions for the same stock symbol. Use this tool when users ask about: stock series information, available trading series, equity series codes, trading segments for a stock, series details, stock trading categories, available series for trading, equity series lookup, or when needing to understand what trading series are available for a specific stock symbol. Sample queries: 'What series are available for RELIANCE?', 'Show me trading series for TCS', 'Get series information for HDFCBANK', 'What are the available series for INFY?', 'Show me equity series for ITC', 'Get series details for BAJFINANCE', 'What trading series exist for TITAN?', 'Show me series information for ADANIPORTS', 'Get available series for HINDUNILVR', 'What are the series codes for WIPRO?'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/series/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_trade_info",
+        "description": "Get comprehensive trading information for a specific NSE equity symbol. Returns detailed trade data including block deal information (Session I/II availability, block deal status), market depth order book (buy/sell quantities, 5-level bid/ask prices and quantities), trade statistics (total traded volume, total traded value, total market cap, free float market cap, impact cost, daily/annual volatility, market lot, active series), Value at Risk (VaR) data (security VaR, index VaR, VaR margin, extreme loss margin, adhoc margin, applicable margin), and security-wise delivery position (quantity traded, delivery quantity, delivery to traded quantity ratio, series remarks, delivery position date). Use this tool when users ask about: stock trading information, trade statistics, market depth data, order book information, trading volumes, delivery data, VaR margins, block deal information, trading analysis, or comprehensive trading details for a specific stock symbol. Sample queries: 'Get trading info for RELIANCE', 'Show me trade statistics for TCS', 'What is the market depth for HDFCBANK?', 'Get delivery data for INFY', 'Show me VaR margins for ITC', 'What are the trading volumes for BAJFINANCE?', 'Get order book data for TITAN', 'Show me block deal info for ADANIPORTS', 'What is the delivery ratio for HINDUNILVR?', 'Get comprehensive trade data for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/tradeInfo/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_corporate_info",
+        "description": "Get comprehensive corporate information for a specific NSE equity symbol. Returns detailed corporate data including latest announcements (recent corporate announcements with broadcast dates and subjects like Analysts/Institutional Investor Meet, Incorporation, Updates), corporate actions (historical dividends, bonus issues, demergers with ex-dates and purposes), shareholding patterns (quarterly promoter holdings, public holdings, employee trust holdings with percentages), financial results (quarterly and annual income, expenditure, EPS, profit/loss before/after tax, audit status, consolidated/non-consolidated data, XBRL attachments), and board meetings (meeting dates, purposes, detailed meeting agendas). Use this tool when users ask about: corporate announcements, company news, corporate actions, dividends, bonus issues, shareholding patterns, financial results, board meetings, company updates, corporate governance, or comprehensive corporate information for a specific stock symbol. Sample queries: 'Get corporate info for RELIANCE', 'Show me latest announcements for TCS', 'What are the corporate actions for HDFCBANK?', 'Get shareholding pattern for INFY', 'Show me financial results for ITC', 'What are the board meetings for BAJFINANCE?', 'Get dividend history for TITAN', 'Show me corporate announcements for ADANIPORTS', 'What is the shareholding for HINDUNILVR?', 'Get comprehensive corporate data for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/corporateInfo/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_options",
+        "description": "Get comprehensive options chain data for a specific NSE equity symbol. Returns detailed options data including expiry dates, strike prices, call options (CE) and put options (PE) with open interest, change in open interest, percentage changes, total traded volume, implied volatility, last price, price changes, bid-ask spreads, total buy/sell quantities, underlying value, and real-time timestamps. Use this tool when users ask about: options chain, call options, put options, strike prices, expiry dates, open interest, options volume, implied volatility, options pricing, bid-ask spreads, options trading data, or comprehensive options analysis for a specific stock symbol. Sample queries: 'Get options chain for RELIANCE', 'Show me call options for TCS', 'What are the put options for HDFCBANK?', 'Get strike prices for INFY options', 'Show me options volume for ITC', 'What is the open interest for BAJFINANCE options?', 'Get implied volatility for TITAN options', 'Show me options expiry dates for ADANIPORTS', 'What are the bid-ask spreads for HINDUNILVR options?', 'Get comprehensive options data for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/options/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_intraday",
+        "description": "Get comprehensive intraday trading data for a specific NSE equity symbol with optional pre-open market data. Returns detailed intraday information including stock identifier, company name, real-time price movements with precise timestamps (Unix milliseconds), time-series graph data showing second-by-second or minute-by-minute price fluctuations, current trading session price history, live price action, intraday price range, and optional pre-market trading data when preOpen parameter is enabled. Use this tool when users ask about: intraday data, real-time prices, live trading data, current session prices, intraday price movements, time-series data, live market data, current stock price, intraday charts, real-time price action, pre-market data, or live trading session information for a specific stock symbol. Sample queries: 'Get intraday data for RELIANCE', 'Show me real-time prices for TCS', 'What is the current price of HDFCBANK?', 'Get live trading data for INFY', 'Show me intraday movements for ITC', 'What are the current session prices for BAJFINANCE?', 'Get pre-market data for TITAN', 'Show me live price action for ADANIPORTS', 'What is the intraday range for HINDUNILVR?', 'Get real-time market data for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            },
+            "preOpen": {
+              "type": "boolean",
+              "description": "Boolean to get preOpen data",
+              "default": false
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/intraday/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_equity_historical",
+        "description": "Get comprehensive historical price data for a specific NSE equity symbol within a specified date range. Returns detailed historical information including daily high/low prices, opening/closing prices, last traded price, previous close, total traded quantity and value, total number of trades, VWAP (Volume Weighted Average Price), 52-week high/low prices, stock symbol, series, market type, ISIN, timestamps, and meta information with date ranges. Use this tool when users ask about: historical prices, past price data, historical charts, price history, historical performance, past trading data, historical volume, price trends over time, historical analysis, backtesting data, price movements over time, or historical market data for a specific stock symbol within a date range. Sample queries: 'Get historical data for RELIANCE from 2025-09-10 to 2025-09-14', 'Show me past prices for TCS last month', 'What was the historical performance of HDFCBANK?', 'Get price history for INFY over 3 months', 'Show me historical volume for ITC', 'What are the 52-week highs for BAJFINANCE?', 'Get historical charts for TITAN', 'Show me past trading data for ADANIPORTS', 'What is the historical range for HINDUNILVR?', 'Get historical analysis for WIPRO'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "symbol": {
+              "type": "string",
+              "description": "NSE Symbol of the Equity"
+            },
+            "dateStart": {
+              "type": "string",
+              "format": "date",
+              "description": "Start date to pull historical data (format: YYYY-MM-DD)"
+            },
+            "dateEnd": {
+              "type": "string",
+              "format": "date",
+              "description": "End date to pull historical data (format: YYYY-MM-DD)"
+            }
+          },
+          "required": ["symbol"]
+        },
+        "endpoint": "/api/equity/historical/{symbol}",
+        "method": "GET",
+        "tags": ["Equity"]
+      },
+      {
+        "name": "get_index_details",
+        "description": "Get comprehensive detailed information about a specific NSE index including index overview, performance data, constituent stocks, and market status. Returns detailed index information including index name, advance/decline data, current price, open/high/low/previous close, price changes, 52-week range, volume data, market capitalization, individual constituent stock details (symbol, company name, industry, price data, volume, 52-week data, technical indicators, chart URLs, ISIN, listing date, active series, F&O status), market status, trade date, historical performance (30-day and 365-day changes), and real-time timestamps. Use this tool when users ask about: index details, NSE index information, index constituents, index performance, index stocks, market indices, index analysis, index data, index overview, index composition, index charts, or comprehensive index information for a specific NSE index symbol. Sample queries: 'Get NIFTY 50 index details', 'Show me NIFTY BANK index information', 'What are the constituents of NIFTY IT?', 'Get index performance for NIFTY MIDCAP 100', 'Show me NIFTY AUTO index data', 'What is the current status of NIFTY PHARMA?', 'Get index overview for NIFTY FMCG', 'Show me NIFTY METAL index constituents', 'What are the details for NIFTY ENERGY?', 'Get comprehensive data for NIFTY REALTY'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE index symbol"
+            }
+          },
+          "required": ["indexSymbol"]
+        },
+        "endpoint": "/api/index/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Index"]
+      },
+      {
+        "name": "get_index_options",
+        "description": "Get options chain data for a specific NSE index",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE index symbol"
+            }
+          },
+          "required": ["indexSymbol"]
+        },
+        "endpoint": "/api/index/options/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Index"]
+      },
+      {
+        "name": "get_commodity_options",
+        "description": "Get comprehensive options chain data for a specific NSE commodity including expiry dates, strike prices, call options (CE) and put options (PE) with open interest, change in open interest, percentage changes, total traded volume, implied volatility, last price, price changes, bid-ask spreads, total buy/sell quantities, underlying commodity information, and commodity-specific identifiers. Returns detailed commodity options data including multiple expiry dates, various strike price levels, call and put options with complete market data, futures-based options structure, commodity-specific identifiers with precise decimal formatting, and real-time trading information for commodity derivatives. Use this tool when users ask about: commodity options chain, commodity call options, commodity put options, commodity strike prices, commodity expiry dates, commodity options volume, commodity implied volatility, commodity options pricing, commodity bid-ask spreads, commodity options trading data, commodity derivatives, or comprehensive commodity options analysis for a specific commodity symbol. Sample queries: 'Get options chain for GOLD', 'Show me call options for SILVER', 'What are the put options for CRUDEOIL?', 'Get strike prices for NATURALGAS options', 'Show me options volume for COPPER', 'What is the open interest for ZINC options?', 'Get implied volatility for ALUMINIUM options', 'Show me options expiry dates for LEAD', 'What are the bid-ask spreads for NICKEL options?', 'Get comprehensive options data for COTTON'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "commoditySymbol": {
+              "type": "string",
+              "description": "NSE commodity symbol"
+            }
+          },
+          "required": ["commoditySymbol"]
+        },
+        "endpoint": "/api/commodity/options/{commoditySymbol}",
+        "method": "GET",
+        "tags": ["Commodity"]
+      },
+      {
+        "name": "get_index_intraday",
+        "description": "Get comprehensive intraday trading data for a specific NSE index with optional pre-open data. Returns detailed index information including index identifier, index name, real-time index movements with precise timestamps, time-series graph data with second-by-second or minute-by-minute index fluctuations, current trading session data, live index action throughout the trading day, session tracking (Pre-Open, Normal Market), market status, and intraday index range. Use this tool when you need real-time index data, current index performance, live index movements, intraday index analysis, index chart data, current index session data, index price action, or index market status. Sample query prompts: 'Show me NIFTY 50 intraday data', 'Get current NIFTY 50 live price movements', 'What is the current NIFTY 50 index value?', 'Show me NIFTY 50 real-time chart data', 'Get NIFTY 50 intraday performance', 'What are the current NIFTY 50 price movements?', 'Show me NIFTY 50 live trading data', 'Get NIFTY 50 current session data', 'What is NIFTY 50 doing right now?', 'Show me NIFTY 50 intraday range', 'Get NIFTY 50 pre-open data', 'What is the current NIFTY 50 market status?', 'Show me NIFTY 50 live index action', 'Get NIFTY 50 current trading activity', 'What are the NIFTY 50 intraday movements?', 'Show me NIFTY 50 real-time index data', 'Get NIFTY 50 current index performance', 'What is NIFTY 50 trading at now?', 'Show me NIFTY 50 live market data', 'Get NIFTY 50 intraday chart data'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE index symbol"
+            },
+            "preOpen": {
+              "type": "boolean",
+              "description": "Boolean to get preOpen data",
+              "default": false
+            }
+          },
+          "required": ["indexSymbol"]
+        },
+        "endpoint": "/api/index/intraday/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Index"]
+      },
+      {
+        "name": "get_index_historical",
+        "description": "Get comprehensive historical data for a specific NSE index within a date range. Returns detailed index information including index close online records with daily price data (open, high, low, close index values), timestamps, daily range data, index turnover records with traded quantity and turnover values, historical price trends, volume analysis, turnover analysis, and comprehensive historical data within specified date range. Use this tool when you need historical index data, index price history, index performance analysis, index trend analysis, index volume data, index turnover data, index historical charts, index backtesting data, or index historical analysis. Sample query prompts: 'Show me NIFTY 50 historical data from August to September 2025', 'Get NIFTY 50 price history for the last month', 'What was NIFTY 50 performance in August 2025?', 'Show me NIFTY 50 historical trends', 'Get NIFTY 50 volume data for September 2025', 'What is NIFTY 50 historical range?', 'Show me NIFTY 50 turnover data', 'Get NIFTY 50 historical charts', 'What was NIFTY 50 daily performance?', 'Show me NIFTY 50 historical analysis', 'Get NIFTY 50 price movements over time', 'What is NIFTY 50 historical volatility?', 'Show me NIFTY 50 trading volume history', 'Get NIFTY 50 historical OHLC data', 'What was NIFTY 50 performance trend?', 'Show me NIFTY 50 historical market data', 'Get NIFTY 50 historical price range', 'What is NIFTY 50 historical turnover?', 'Show me NIFTY 50 historical price action', 'Get NIFTY 50 historical market analysis'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE Index Symbol of the Equity"
+            },
+            "dateStart": {
+              "type": "string",
+              "format": "date",
+              "description": "Start date to pull historical data (format: YYYY-MM-DD)"
+            },
+            "dateEnd": {
+              "type": "string",
+              "format": "date",
+              "description": "End date to pull historical data (format: YYYY-MM-DD)"
+            }
+          },
+          "required": ["indexSymbol", "dateStart", "dateEnd"]
+        },
+        "endpoint": "/api/index/historical/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Index"]
+      },
+      {
+        "name": "get_gainers_and_losers",
+        "description": "Get comprehensive gainers and losers data for a specific NSE index. Returns detailed market performance data including gainers (stocks that have gained in value) and losers (stocks that have declined in value) with stock details (symbol, identifier, series, company name, industry), price data (open, day high, day low, last price, previous close, change, percentage change), volume data (total traded volume, total traded value), 52-week data (year high, year low, near 52-week high/low percentages), performance data (365-day and 30-day percentage changes), market capitalization, chart URLs (365-day, 30-day, today's chart paths), stock information (ISIN, listing date, active series, F&O status, debt status, suspension status), performance comparison, sector analysis, volume analysis, and technical indicators. Use this tool when you need market performance data, top gainers and losers, index performance analysis, sector performance, market movers, stock performance comparison, market trends, or market analysis. Sample query prompts: 'Show me NIFTY 50 gainers and losers', 'Get top gainers and losers for NIFTY 50', 'What are the best and worst performing stocks in NIFTY 50?', 'Show me NIFTY 50 market movers', 'Get NIFTY 50 top performers and underperformers', 'What stocks are gaining and losing in NIFTY 50?', 'Show me NIFTY 50 winners and losers', 'Get NIFTY 50 stock performance comparison', 'What are the biggest movers in NIFTY 50?', 'Show me NIFTY 50 market performance', 'Get NIFTY 50 gainers and decliners', 'What stocks are up and down in NIFTY 50?', 'Show me NIFTY 50 performance leaders and laggards', 'Get NIFTY 50 market trends', 'What are the top and bottom performers in NIFTY 50?', 'Show me NIFTY 50 stock movers', 'Get NIFTY 50 performance analysis', 'What stocks are performing well and poorly in NIFTY 50?', 'Show me NIFTY 50 market leaders and losers', 'Get NIFTY 50 performance breakdown'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE index symbol"
+            }
+          },
+          "required": ["indexSymbol"]
+        },
+        "endpoint": "/api/gainersAndLosers/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Helpers"]
+      },
+      {
+        "name": "get_most_active_equities",
+        "description": "Get comprehensive most active equities data for a specific NSE index. Returns detailed trading activity data including by volume (stocks ranked by highest trading volume) and by value (stocks ranked by highest trading value) with stock details (symbol, identifier, series, company name, industry), price data (open, day high, day low, last price, previous close, change, percentage change), volume data (total traded volume, total traded value), 52-week data (year high, year low, near 52-week high/low percentages), performance data (365-day and 30-day percentage changes), market capitalization, chart URLs (365-day, 30-day, today's chart paths), stock information (ISIN, listing date, active series, F&O status, debt status, suspension status), volume analysis, value analysis, market activity, sector analysis, and performance comparison. Use this tool when you need most active stocks, trading activity data, volume leaders, value leaders, market liquidity, active trading stocks, market movers by volume, market movers by value, trading volume analysis, or market activity analysis. Sample query prompts: 'Show me NIFTY 50 most active equities', 'Get most active stocks for NIFTY 50', 'What are the most traded stocks in NIFTY 50?', 'Show me NIFTY 50 volume leaders', 'Get NIFTY 50 value leaders', 'What stocks have the highest trading volume in NIFTY 50?', 'Show me NIFTY 50 most liquid stocks', 'Get NIFTY 50 active trading stocks', 'What are the most active stocks by volume in NIFTY 50?', 'Show me NIFTY 50 most active stocks by value', 'Get NIFTY 50 trading activity data', 'What stocks are most actively traded in NIFTY 50?', 'Show me NIFTY 50 market movers by volume', 'Get NIFTY 50 market movers by value', 'What are the top volume stocks in NIFTY 50?', 'Show me NIFTY 50 top value stocks', 'Get NIFTY 50 trading volume analysis', 'What stocks have the highest trading value in NIFTY 50?', 'Show me NIFTY 50 market activity', 'Get NIFTY 50 liquidity analysis'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "indexSymbol": {
+              "type": "string",
+              "description": "NSE index symbol"
+            }
+          },
+          "required": ["indexSymbol"]
+        },
+        "endpoint": "/api/mostActive/{indexSymbol}",
+        "method": "GET",
+        "tags": ["Helpers"]
+      },
+      {
+        "name": "zerodha_login",
+        "description": "Start Zerodha authentication process by generating login URL. Returns a secure authentication URL that users can visit to log into their Zerodha account and authorize the application. This initiates the OAuth flow for accessing Zerodha trading APIs. Use this tool when you need to authenticate with Zerodha, start login process, get authorization URL, connect to Zerodha account, or begin trading session. Sample query prompts: 'Start Zerodha login process', 'Get Zerodha authentication URL', 'Connect to my Zerodha account', 'Begin Zerodha login', 'Get login URL for Zerodha', 'Authenticate with Zerodha', 'Start Zerodha authorization', 'Get Zerodha login link', 'Connect Zerodha trading account', 'Initialize Zerodha session', 'Get Zerodha OAuth URL', 'Start Zerodha authentication flow', 'Get Zerodha login page', 'Begin Zerodha account connection', 'Get Zerodha authorization link', 'Start Zerodha login flow', 'Get Zerodha login URL', 'Connect to Zerodha', 'Initialize Zerodha login', 'Get Zerodha authentication link'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/login-url",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+          {
+      "name": "zerodha_auth_status",
+      "description": "Check if user is authenticated with Zerodha. Returns authentication status indicating whether the user is currently logged in and has valid access tokens for Zerodha trading APIs. This helps determine if trading operations can be performed or if re-authentication is required. Use this tool when you need to check login status, verify authentication, check if logged in, validate session, or confirm Zerodha connection. Sample query prompts: 'Check if I am logged into Zerodha', 'Verify Zerodha authentication status', 'Am I connected to Zerodha?', 'Check Zerodha login status', 'Verify Zerodha session', 'Check if Zerodha is authenticated', 'Am I logged in to Zerodha?', 'Check Zerodha connection status', 'Verify Zerodha access', 'Check Zerodha authentication', 'Am I authenticated with Zerodha?', 'Check Zerodha login state', 'Verify Zerodha session status', 'Check if Zerodha is connected', 'Am I signed in to Zerodha?', 'Check Zerodha auth status', 'Verify Zerodha login', 'Check Zerodha authentication state', 'Am I logged into Zerodha account?', 'Check Zerodha connection'",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "endpoint": "/zerodha/status",
+      "method": "GET",
+      "tags": ["Zerodha"]
+    },
+    {
+      "name": "zerodha_session_info",
+      "description": "Get detailed session information including user ID and login time. Returns comprehensive session details such as user ID, login timestamp, session duration, and other relevant session metadata for the current Zerodha trading session. This helps track session activity and provides context for trading operations. Use this tool when you need session details, user information, login time, session metadata, or session tracking. Sample query prompts: 'Get my Zerodha session information', 'Show Zerodha session details', 'Get Zerodha user ID and login time', 'Show my Zerodha session info', 'Get Zerodha session metadata', 'Show Zerodha login details', 'Get Zerodha session data', 'Show Zerodha user session', 'Get Zerodha session information', 'Show Zerodha session details', 'Get Zerodha login information', 'Show Zerodha session info', 'Get Zerodha session details', 'Show Zerodha user details', 'Get Zerodha session data', 'Show Zerodha session information', 'Get Zerodha session info', 'Show Zerodha session metadata', 'Get Zerodha session details', 'Show Zerodha session information'",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      },
+      "endpoint": "/zerodha/session",
+      "method": "GET",
+      "tags": ["Zerodha"]
+    },
+      {
+        "name": "zerodha_user_profile",
+        "description": "Get user profile information from Zerodha account. Returns comprehensive user profile data including personal details, account information, KYC status, and other relevant profile metadata from the Zerodha trading account. This provides essential user context for trading operations and account management. Use this tool when you need user profile, account details, personal information, KYC status, or user data. Sample query prompts: 'Get my Zerodha profile information', 'Show Zerodha user profile', 'Get Zerodha account details', 'Show my Zerodha profile', 'Get Zerodha user information', 'Show Zerodha profile data', 'Get Zerodha account profile', 'Show Zerodha user details', 'Get Zerodha profile info', 'Show Zerodha account information', 'Get Zerodha user profile', 'Show Zerodha profile details', 'Get Zerodha account data', 'Show Zerodha user info', 'Get Zerodha profile information', 'Show Zerodha account profile', 'Get Zerodha user data', 'Show Zerodha profile info', 'Get Zerodha account details', 'Show Zerodha user profile'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/profile",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_mf_holdings",
+        "description": "Get user's mutual fund holdings with portfolio details, P&L, and summary. Returns comprehensive mutual fund portfolio information including fund details, current values, invested amounts, profit/loss calculations, and portfolio summary from the Zerodha account. This provides complete visibility into mutual fund investments and performance. Use this tool when you need mutual fund holdings, MF portfolio, fund investments, MF P&L, portfolio summary, or mutual fund data. Sample query prompts: 'Get my Zerodha mutual fund holdings', 'Show Zerodha MF portfolio', 'Get Zerodha mutual fund investments', 'Show Zerodha MF holdings', 'Get Zerodha mutual fund P&L', 'Show Zerodha MF portfolio details', 'Get Zerodha mutual fund summary', 'Show Zerodha MF investments', 'Get Zerodha mutual fund data', 'Show Zerodha MF holdings details', 'Get Zerodha mutual fund portfolio', 'Show Zerodha MF P&L', 'Get Zerodha mutual fund holdings', 'Show Zerodha MF summary', 'Get Zerodha mutual fund investments', 'Show Zerodha MF portfolio data', 'Get Zerodha mutual fund holdings', 'Show Zerodha MF investments', 'Get Zerodha mutual fund portfolio', 'Show Zerodha MF holdings'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/mf/holdings",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_user_margins",
+        "description": "Get user's funds, cash, and margin information for all trading segments (equity and commodity). Returns comprehensive margin and fund details including available cash, utilized margins, available margins, and fund balances across all trading segments from the Zerodha account. This provides essential information for trading decisions and position sizing. Use this tool when you need margin information, fund details, cash balance, trading limits, available funds, or margin data. Sample query prompts: 'Get my Zerodha margin information', 'Show Zerodha fund details', 'Get Zerodha cash balance', 'Show Zerodha margin data', 'Get Zerodha available funds', 'Show Zerodha margin details', 'Get Zerodha fund balance', 'Show Zerodha margin information', 'Get Zerodha cash details', 'Show Zerodha fund information', 'Get Zerodha margin balance', 'Show Zerodha fund data', 'Get Zerodha available margin', 'Show Zerodha cash information', 'Get Zerodha margin details', 'Show Zerodha fund balance', 'Get Zerodha margin data', 'Show Zerodha fund details', 'Get Zerodha margin information', 'Show Zerodha fund balance'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/margins",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_user_margins_segment",
+        "description": "Get user's funds, cash, and margin information for a specific trading segment (equity or commodity). Returns detailed margin and fund information for the specified trading segment including available cash, utilized margins, available margins, and fund balances. This provides segment-specific information for targeted trading decisions and position sizing. Use this tool when you need segment-specific margin information, equity margins, commodity margins, segment fund details, or trading segment limits. Sample query prompts: 'Get Zerodha equity margin information', 'Show Zerodha commodity margins', 'Get Zerodha equity fund details', 'Show Zerodha commodity fund balance', 'Get Zerodha equity cash balance', 'Show Zerodha commodity margin data', 'Get Zerodha equity available funds', 'Show Zerodha commodity margin details', 'Get Zerodha equity margin balance', 'Show Zerodha commodity fund information', 'Get Zerodha equity margin data', 'Show Zerodha commodity cash details', 'Get Zerodha equity available margin', 'Show Zerodha commodity fund balance', 'Get Zerodha equity margin details', 'Show Zerodha commodity margin information', 'Get Zerodha equity fund data', 'Show Zerodha commodity margin balance', 'Get Zerodha equity margin information', 'Show Zerodha commodity fund details'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "segment": {
+              "type": "string",
+              "enum": ["equity", "commodity"],
+              "description": "Trading segment to get margins for"
+            }
+          },
+          "required": ["segment"]
+        },
+        "endpoint": "/zerodha/margins/{segment}",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_logout",
+        "description": "Logout from Zerodha API and invalidate access token. This destroys the API session and requires re-authentication for further interactions. Securely terminates the current trading session and revokes all access tokens to ensure account security. Use this tool when you need to logout, end session, disconnect, terminate connection, or secure logout. Sample query prompts: 'Logout from Zerodha', 'End Zerodha session', 'Disconnect from Zerodha', 'Logout Zerodha account', 'End Zerodha trading session', 'Disconnect Zerodha', 'Logout Zerodha API', 'End Zerodha connection', 'Disconnect Zerodha account', 'Logout from Zerodha trading', 'End Zerodha session', 'Disconnect Zerodha API', 'Logout Zerodha', 'End Zerodha connection', 'Disconnect from Zerodha trading', 'Logout Zerodha session', 'End Zerodha API session', 'Disconnect Zerodha trading', 'Logout Zerodha connection', 'End Zerodha trading session'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/logout",
+        "method": "POST",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_place_order",
+        "description": "Place a new trading order with Zerodha. This tool places REGULAR orders. For other varieties (amo, co, iceberg, auction), use the specific variety tools. Comprehensive parameter validation included. Executes buy/sell orders for stocks, options, futures, and other instruments with various order types (MARKET, LIMIT, SL, SL-M) and products (CNC, NRML, MIS, MTF). Use this tool when you need to place orders, buy stocks, sell stocks, trade options, trade futures, place market orders, place limit orders, or place stop loss orders. Sample query prompts: 'Buy 100 shares of RELIANCE', 'Sell 50 shares of TCS', 'Place buy order for INFY', 'Sell RELIANCE at market price', 'Buy TCS with limit order', 'Place stop loss order', 'Buy options contract', 'Sell futures contract', 'Place market buy order', 'Place limit sell order', 'Buy stock with stop loss', 'Sell options with limit', 'Place trading order', 'Buy equity shares', 'Sell equity shares', 'Place buy order', 'Place sell order', 'Trade stocks', 'Buy shares', 'Sell shares'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "tradingsymbol": {
+              "type": "string",
+              "description": "Trading symbol of the instrument (e.g., ACC, RELIANCE)"
+            },
+            "exchange": {
+              "type": "string",
+              "enum": ["NSE", "BSE", "NFO", "CDS", "BCD", "MCX"],
+              "description": "Exchange name"
+            },
+            "transaction_type": {
+              "type": "string",
+              "enum": ["BUY", "SELL"],
+              "description": "Buy or sell transaction"
+            },
+            "order_type": {
+              "type": "string",
+              "enum": ["MARKET", "LIMIT", "SL", "SL-M"],
+              "description": "Order type (MARKET for immediate execution, LIMIT for specific price, SL for stop loss)"
+            },
+            "quantity": {
+              "type": "integer",
+              "description": "Quantity to transact (must be > 0)"
+            },
+            "product": {
+              "type": "string",
+              "enum": ["CNC", "NRML", "MIS", "MTF"],
+              "description": "Margin product type (CNC for equity, NRML/MIS for F&O)"
+            },
+            "price": {
+              "type": "string",
+              "description": "Price for LIMIT orders (required for LIMIT orders)"
+            },
+            "trigger_price": {
+              "type": "string",
+              "description": "Trigger price for SL orders (required for SL/SL-M orders)"
+            },
+            "validity": {
+              "type": "string",
+              "enum": ["DAY", "IOC", "TTL"],
+              "description": "Order validity period"
+            },
+            "tag": {
+              "type": "string",
+              "description": "Optional tag to identify the order (max 20 chars)"
+            }
+          },
+          "required": ["tradingsymbol", "exchange", "transaction_type", "order_type", "quantity", "product"]
+        },
+        "endpoint": "/zerodha/orders/regular",
+        "method": "POST",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_place_amo_order",
+        "description": "Place an After Market Order (AMO) with Zerodha. Comprehensive parameter validation included. Executes orders that will be placed in the next trading session after market hours. AMO orders are queued and executed when the market opens. Use this tool when you need to place AMO orders, after market orders, pre-market orders, or orders for next trading session. Sample query prompts: 'Place AMO buy order for RELIANCE', 'Set after market order for TCS', 'Place AMO sell order', 'Buy RELIANCE after market hours', 'Sell TCS with AMO', 'Place after market buy order', 'Set AMO limit order', 'Place pre-market order', 'Buy stock after market', 'Sell stock with AMO', 'Place AMO order', 'After market trading', 'Pre-market order', 'AMO buy order', 'AMO sell order', 'After market buy', 'After market sell', 'AMO trading', 'Pre-market trading', 'After hours order'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "tradingsymbol": {
+              "type": "string",
+              "description": "Trading symbol of the instrument (e.g., ACC, RELIANCE)"
+            },
+            "exchange": {
+              "type": "string",
+              "enum": ["NSE", "BSE", "NFO", "CDS", "BCD", "MCX"],
+              "description": "Exchange name"
+            },
+            "transaction_type": {
+              "type": "string",
+              "enum": ["BUY", "SELL"],
+              "description": "Buy or sell transaction"
+            },
+            "order_type": {
+              "type": "string",
+              "enum": ["MARKET", "LIMIT", "SL", "SL-M"],
+              "description": "Order type (MARKET for immediate execution, LIMIT for specific price, SL for stop loss)"
+            },
+            "quantity": {
+              "type": "integer",
+              "description": "Quantity to transact (must be > 0)"
+            },
+            "product": {
+              "type": "string",
+              "enum": ["CNC", "NRML", "MIS", "MTF"],
+              "description": "Margin product type (CNC for equity, NRML/MIS for F&O)"
+            },
+            "price": {
+              "type": "string",
+              "description": "Price for LIMIT orders (required for LIMIT orders)"
+            },
+            "trigger_price": {
+              "type": "string",
+              "description": "Trigger price for SL orders (required for SL/SL-M orders)"
+            },
+            "validity": {
+              "type": "string",
+              "enum": ["DAY", "IOC", "TTL"],
+              "description": "Order validity period"
+            },
+            "tag": {
+              "type": "string",
+              "description": "Optional tag to identify the order (max 20 chars)"
+            }
+          },
+          "required": ["tradingsymbol", "exchange", "transaction_type", "order_type", "quantity", "product"]
+        },
+        "endpoint": "/zerodha/orders/amo",
+        "method": "POST",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_place_co_order",
+        "description": "Place a Cover Order (CO) with Zerodha. Comprehensive parameter validation included. Executes cover orders that automatically place a stop loss order when the main order is executed, providing risk management for trading positions. Use this tool when you need to place cover orders, CO orders, orders with automatic stop loss, or risk-managed orders. Sample query prompts: 'Place cover order for RELIANCE', 'Buy TCS with cover order', 'Place CO order with stop loss', 'Sell RELIANCE with cover order', 'Buy stock with CO', 'Place cover order', 'CO buy order', 'CO sell order', 'Cover order trading', 'Buy with cover order', 'Sell with cover order', 'Place CO buy order', 'Place CO sell order', 'Cover order for stock', 'CO trading order', 'Buy stock CO', 'Sell stock CO', 'Cover order buy', 'Cover order sell', 'CO order placement'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "tradingsymbol": {
+              "type": "string",
+              "description": "Trading symbol of the instrument (e.g., ACC, RELIANCE)"
+            },
+            "exchange": {
+              "type": "string",
+              "enum": ["NSE", "BSE", "NFO", "CDS", "BCD", "MCX"],
+              "description": "Exchange name"
+            },
+            "transaction_type": {
+              "type": "string",
+              "enum": ["BUY", "SELL"],
+              "description": "Buy or sell transaction"
+            },
+            "order_type": {
+              "type": "string",
+              "enum": ["MARKET", "LIMIT", "SL", "SL-M"],
+              "description": "Order type (MARKET for immediate execution, LIMIT for specific price, SL for stop loss)"
+            },
+            "quantity": {
+              "type": "integer",
+              "description": "Quantity to transact (must be > 0)"
+            },
+            "product": {
+              "type": "string",
+              "enum": ["CNC", "NRML", "MIS", "MTF"],
+              "description": "Margin product type (CNC for equity, NRML/MIS for F&O)"
+            },
+            "price": {
+              "type": "string",
+              "description": "Price for LIMIT orders (required for LIMIT orders)"
+            },
+            "trigger_price": {
+              "type": "string",
+              "description": "Trigger price for SL orders (required for SL/SL-M orders)"
+            },
+            "validity": {
+              "type": "string",
+              "enum": ["DAY", "IOC", "TTL"],
+              "description": "Order validity period"
+            },
+            "tag": {
+              "type": "string",
+              "description": "Optional tag to identify the order (max 20 chars)"
+            }
+          },
+          "required": ["tradingsymbol", "exchange", "transaction_type", "order_type", "quantity", "product"]
+        },
+        "endpoint": "/zerodha/orders/co",
+        "method": "POST",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_get_orders",
+        "description": "Get all orders for the current day including open, pending, and executed ones. Orders are transient and only live for a day in the system. Returns comprehensive order information including order status, execution details, and order history for the current trading day. Use this tool when you need to view orders, check order status, see order history, track orders, or monitor trading activity. Sample query prompts: 'Get my Zerodha orders', 'Show Zerodha order history', 'Check Zerodha order status', 'View Zerodha orders', 'Get Zerodha order details', 'Show Zerodha trading orders', 'Check Zerodha order list', 'View Zerodha order history', 'Get Zerodha order status', 'Show Zerodha order data', 'Check Zerodha orders', 'View Zerodha order details', 'Get Zerodha order information', 'Show Zerodha order list', 'Check Zerodha order data', 'View Zerodha order status', 'Get Zerodha order history', 'Show Zerodha order details', 'Check Zerodha order information', 'View Zerodha order list'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/orders",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_get_order_history",
+        "description": "Get the complete history of an order showing all stages from placement to completion. Returns detailed order lifecycle information including order placement, modifications, executions, and completion status for a specific order ID. Use this tool when you need to track specific order, check order lifecycle, view order execution details, or monitor order progress. Sample query prompts: 'Get Zerodha order history for order ID', 'Show Zerodha order execution details', 'Check Zerodha order lifecycle', 'View Zerodha order progress', 'Get Zerodha order status details', 'Show Zerodha order execution history', 'Check Zerodha order tracking', 'View Zerodha order details', 'Get Zerodha order information', 'Show Zerodha order execution', 'Check Zerodha order history', 'View Zerodha order lifecycle', 'Get Zerodha order progress', 'Show Zerodha order tracking', 'Check Zerodha order execution', 'View Zerodha order status', 'Get Zerodha order details', 'Show Zerodha order information', 'Check Zerodha order progress', 'View Zerodha order execution'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "Unique order ID to get history for"
+            }
+          },
+          "required": ["order_id"]
+        },
+        "endpoint": "/zerodha/orders/{order_id}",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_get_trades",
+        "description": "Get all trades for the current day generated by all executed orders. Returns comprehensive trade information including executed trades, trade details, execution prices, quantities, and trade timestamps for the current trading day. Use this tool when you need to view trades, check trade history, see executed trades, track trade activity, or monitor trade performance. Sample query prompts: 'Get my Zerodha trades', 'Show Zerodha trade history', 'Check Zerodha executed trades', 'View Zerodha trades', 'Get Zerodha trade details', 'Show Zerodha trading activity', 'Check Zerodha trade list', 'View Zerodha trade history', 'Get Zerodha trade data', 'Show Zerodha trade information', 'Check Zerodha trades', 'View Zerodha trade details', 'Get Zerodha trade status', 'Show Zerodha trade list', 'Check Zerodha trade data', 'View Zerodha trade information', 'Get Zerodha trade history', 'Show Zerodha trade details', 'Check Zerodha trade activity', 'View Zerodha trade list'",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": []
+        },
+        "endpoint": "/zerodha/trades",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      },
+      {
+        "name": "zerodha_get_order_trades",
+        "description": "Get trades for a specific order showing the trades spawned and executed by that particular order. Returns detailed trade information for a specific order ID including all trades generated by that order, execution details, and trade outcomes. Use this tool when you need to track order trades, check order execution, view order trade details, or monitor specific order performance. Sample query prompts: 'Get Zerodha trades for order ID', 'Show Zerodha order trade details', 'Check Zerodha order execution trades', 'View Zerodha order trades', 'Get Zerodha order trade history', 'Show Zerodha order execution details', 'Check Zerodha order trade list', 'View Zerodha order trade data', 'Get Zerodha order trade information', 'Show Zerodha order trade status', 'Check Zerodha order trades', 'View Zerodha order trade details', 'Get Zerodha order trade execution', 'Show Zerodha order trade list', 'Check Zerodha order trade data', 'View Zerodha order trade information', 'Get Zerodha order trade history', 'Show Zerodha order trade details', 'Check Zerodha order trade execution', 'View Zerodha order trade list'",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "Unique order ID to get trades for"
+            }
+          },
+          "required": ["order_id"]
+        },
+        "endpoint": "/zerodha/orders/{order_id}/trades",
+        "method": "GET",
+        "tags": ["Zerodha"]
+      }
+    ]
+  }
